@@ -10,36 +10,61 @@ I'm a web developer from Brazil focused on front-end development and full-stack 
 
 [Português](./README.pt-BR.md) · [Repositories](https://github.com/joaovittorr?tab=repositories)
 
-## Current work
+## Featured project
 
-**AgendaPRO** — Scheduling platform evolving into a multi-tenant SaaS for service businesses.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/agendapro-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/agendapro-light.svg">
+  <img alt="AgendaPRO — React, TypeScript, Supabase, PostgreSQL; in development" src="./assets/agendapro-dark.svg" width="100%">
+</picture>
 
-Currently focused on tenant isolation, access control and the transition from a single-business application to a multi-company architecture.
+A scheduling application evolving into a multi-tenant SaaS for service businesses. Current focus: tenant isolation, access control and multi-company architecture.
 
-`React` · `TypeScript` · `Vite` · `Supabase` · `PostgreSQL`
+## Technology stack
 
-*In development — source code and demo are not linked here.*
+**Frontend**
 
-## Selected repositories
+![React · TypeScript · JavaScript · HTML · CSS · Tailwind CSS](https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind&theme=dark)
 
-| Project | Description |
-| :--- | :--- |
-| [portfolio](https://github.com/joaovittorr/portfolio) | Personal portfolio repository |
-| [portfolio_responsivo](https://github.com/joaovittorr/portfolio_responsivo) | Responsive portfolio repository |
+<sub>React · TypeScript · JavaScript · HTML · CSS · Tailwind CSS</sub>
 
-## Technical stack
+**Backend & data**
 
-| Layer | Technologies |
-| :--- | :--- |
-| Interface | React, TypeScript, JavaScript, HTML, CSS |
-| Styling | Tailwind CSS |
-| Application & data | Supabase, PostgreSQL |
-| Tooling | Vite, Git, GitHub |
+![Supabase · PostgreSQL](https://skillicons.dev/icons?i=supabase,postgres&theme=dark)
 
-## Engineering focus
+<sub>Supabase · PostgreSQL</sub>
 
-Accessible interfaces · Maintainable code · Data isolation · Reliable applications
+**Development tools**
+
+![Vite · Git · GitHub](https://skillicons.dev/icons?i=vite,git,github&theme=dark)
+
+<sub>Vite · Git · GitHub</sub>
+
+## Selected work
+
+<a href="https://github.com/joaovittorr/portfolio">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/portfolio-light.svg">
+  <img alt="portfolio — view source" src="./assets/portfolio-dark.svg" width="48%">
+</picture>
+</a>
+<a href="https://github.com/joaovittorr/portfolio_responsivo">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio_responsivo-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/portfolio_responsivo-light.svg">
+  <img alt="portfolio_responsivo — view source" src="./assets/portfolio_responsivo-dark.svg" width="48%">
+</picture>
+</a>
+
+## Engineering principles
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/principles-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/principles-light.svg">
+  <img alt="Architecture, security, experience and continuous improvement" src="./assets/principles-dark.svg" width="100%">
+</picture>
 
 ---
 
-<sub>João Vitor / Web development / Brazil</sub>
+[GitHub / @joaovittorr](https://github.com/joaovittorr)
