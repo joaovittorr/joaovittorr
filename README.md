@@ -1,65 +1,45 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="João Vitor — Web Developer" src="./assets/banner-dark.svg" width="100%">
+</picture>
 
-# Olá, eu sou João Vitor! 👋
+## About
 
-### Desenvolvedor Front-end | React · TypeScript · Next.js
+I'm a web developer from Brazil focused on front-end development and full-stack web applications. I work with React, TypeScript and PostgreSQL to build interfaces and applications with an emphasis on usability, maintainability and data security.
 
-[![Brasil](https://img.shields.io/badge/Brasil-🇧🇷-009739?style=flat)](#)
-[![Desenvolvimento Web](https://img.shields.io/badge/Desenvolvimento-Web-2563eb?style=flat)](#)
+[Português](./README.pt-BR.md) · [Repositories](https://github.com/joaovittorr?tab=repositories)
 
-</div>
+## Current work
 
----
+**AgendaPRO** — Scheduling platform evolving into a multi-tenant SaaS for service businesses.
 
-## 👨‍💻 Sobre mim
+Currently focused on tenant isolation, access control and the transition from a single-business application to a multi-company architecture.
 
-Sou desenvolvedor Front-end, com experiência na criação de aplicações web modernas, responsivas e funcionais.
+`React` · `TypeScript` · `Vite` · `Supabase` · `PostgreSQL`
 
-Tenho interesse em desenvolver soluções digitais que atendam a necessidades reais, desde landing pages até sistemas de gestão e aplicações web completas.
+*In development — source code and demo are not linked here.*
 
-Atualmente, busco aprimorar minhas habilidades, desenvolver projetos próprios e ampliar minha experiência na construção de aplicações profissionais.
+## Selected repositories
 
-- 💻 Desenvolvimento de interfaces modernas e responsivas.
-- 🚀 Criação de sistemas web e aplicações de gestão.
-- 🧩 Foco em organização, usabilidade e experiência do usuário.
-- 📚 Aprendizado contínuo e evolução profissional.
-- 🤝 Aberto a projetos, colaborações e oportunidades.
+| Project | Description |
+| :--- | :--- |
+| [portfolio](https://github.com/joaovittorr/portfolio) | Personal portfolio repository |
+| [portfolio_responsivo](https://github.com/joaovittorr/portfolio_responsivo) | Responsive portfolio repository |
 
-## 🚀 Tecnologias e ferramentas
+## Technical stack
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,html,css,tailwind,bootstrap,vite,supabase,postgres,git,github" alt="Tecnologias: React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind, Bootstrap, Vite, Supabase, PostgreSQL, Git e GitHub" />
-</div>
+| Layer | Technologies |
+| :--- | :--- |
+| Interface | React, TypeScript, JavaScript, HTML, CSS |
+| Styling | Tailwind CSS |
+| Application & data | Supabase, PostgreSQL |
+| Tooling | Vite, Git, GitHub |
 
-## 💼 Projeto em destaque
+## Engineering focus
 
-### 📅 Sistema de Agendamento
-
-Aplicação web para gerenciamento de agendamentos, com sincronização em tempo real, controle de horários e prevenção de conflitos entre reservas.
-
-**Tecnologias:** React, TypeScript, Vite, Tailwind CSS, Supabase e PostgreSQL.
-
-- [🔗 Ver repositório](COLOQUE_AQUI_O_LINK_DO_PROJETO)
-- [🌐 Acessar demonstração](COLOQUE_AQUI_O_LINK_DA_DEMO)
-
-> Substitua os links acima pelos endereços reais do seu projeto. Se ainda não tiver uma demonstração pública, remova esse item.
-
-## 🎯 Objetivo profissional
-
-Meu objetivo é continuar evoluindo como desenvolvedor, criando aplicações que unam qualidade técnica, boa experiência de uso e soluções práticas para problemas reais.
-
-Busco oportunidades, projetos e colaborações que me permitam crescer profissionalmente e contribuir para o desenvolvimento de produtos digitais.
-
-## 📫 Contato
-
-- 💼 [LinkedIn](COLOQUE_AQUI_SEU_LINKEDIN)
-- 🌐 [Portfólio](COLOQUE_AQUI_SEU_PORTFOLIO)
-- 📧 [E-mail](mailto:SEU_EMAIL)
+Accessible interfaces · Maintainable code · Data isolation · Reliable applications
 
 ---
 
-<div align="center">
-
-⭐ Obrigado por visitar meu perfil!
-
-</div>
+<sub>João Vitor / Web development / Brazil</sub>
