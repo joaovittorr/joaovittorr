@@ -22,23 +22,11 @@ A scheduling application evolving into a multi-tenant SaaS for service businesse
 
 ## Technology stack
 
-**Frontend**
-
-![React · TypeScript · JavaScript · HTML · CSS · Tailwind CSS](https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind&theme=dark)
-
-<sub>React · TypeScript · JavaScript · HTML · CSS · Tailwind CSS</sub>
-
-**Backend & data**
-
-![Supabase · PostgreSQL](https://skillicons.dev/icons?i=supabase,postgres&theme=dark)
-
-<sub>Supabase · PostgreSQL</sub>
-
-**Development tools**
-
-![Vite · Git · GitHub](https://skillicons.dev/icons?i=vite,git,github&theme=dark)
-
-<sub>Vite · Git · GitHub</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-en-light.svg">
+  <img alt="React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Supabase, PostgreSQL, Vite, Git, GitHub" src="./assets/stack-en-dark.svg" width="100%">
+</picture>
 
 ## Selected work
 
@@ -47,15 +35,12 @@ A scheduling application evolving into a multi-tenant SaaS for service businesse
   <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/portfolio-light.svg">
   <img alt="portfolio — view source" src="./assets/portfolio-dark.svg" width="48%">
-</picture>
-</a>
-<a href="https://github.com/joaovittorr/portfolio_responsivo">
+</picture></a><a href="https://github.com/joaovittorr/portfolio_responsivo">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio_responsivo-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/portfolio_responsivo-light.svg">
   <img alt="portfolio_responsivo — view source" src="./assets/portfolio_responsivo-dark.svg" width="48%">
-</picture>
-</a>
+</picture></a>
 
 ## Engineering principles
 
@@ -67,4 +52,9 @@ A scheduling application evolving into a multi-tenant SaaS for service businesse
 
 ---
 
-[GitHub / @joaovittorr](https://github.com/joaovittorr)
+## Connect
+
+Open to professional opportunities, projects and technical collaborations.
+
+[LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-vitor-/) · [GitHub](https://github.com/joaovittorr)
+
